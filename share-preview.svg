@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" rx="48" fill="#fff9f5"/>
+  <path d="M-20 96c58-56 124-42 157-8 44-42 126-25 142 22 49-24 103 8 97 57-5 42-63 58-116 43-39 36-111 27-136-10-59 24-139-8-144-62-2-17 4-31 20-42Z" fill="#1598d0" opacity=".96"/>
+  <path d="M902 490c54-49 121-35 150-1 43-35 120-20 139 24 45-19 90 11 87 51-4 52-67 66-118 47-40 33-107 20-131-15-59 20-134-13-130-63 2-17 2-26 3-43Z" fill="#1598d0" opacity=".96"/>
+  <g fill="#ff6259">
+    <path d="m1003 104 16 37 37 16-37 16-16 37-16-37-37-16 37-16 16-37Z"/>
+    <path d="m1086 194 9 21 21 9-21 9-9 21-9-21-21-9 21-9 9-21Z"/>
+  </g>
+  <text x="104" y="395" fill="#1598d0" font-family="Georgia,serif" font-size="246" font-weight="700" font-style="italic">КП<tspan fill="#ff6259">.</tspan></text>
+  <text x="563" y="282" fill="#16455b" font-family="Arial,sans-serif" font-size="38" font-weight="700">Екатерина Петрова</text>
+  <text x="563" y="338" fill="#1598d0" font-family="Arial,sans-serif" font-size="30">графический и UX/UI дизайнер</text>
+  <path d="M565 377h462" stroke="#ff6259" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 22"/>
+</svg>
